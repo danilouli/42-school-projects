@@ -1,0 +1,6 @@
+if [ $# -le 0 ]
+	then
+		echo "Il faut mettre un dossier"
+		exit 0
+fi
+ls -S1l $1

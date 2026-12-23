@@ -1,0 +1,2 @@
+Dans /etc/resolv.conf on a dans les lignes nameserver les ip du server DNS qu on utilise.
+On peut faire un "cat /etc/resolv.conf | grep nameserver" pour que ce soit plus clair.
